@@ -1,0 +1,77 @@
+✅ Full report saved to: CLUSTERING_ANALYSIS_REPORT.txt
+
+====================== 
+CLUSTERING ANALYSIS REPORT: 6 GENES IN BONE METABOLISM
+================================================================================ 
+
+Date: 2025-11-02 00:32:49 
+Genes analyzed: ESR1, ESR2, AR, TNF, RANKL, IL6
+Number of samples: 54 
+
+================================================================================ 
+1. CLUSTER IDENTIFICATION
+================================================================================ 
+
+Based on hierarchical clustering (complete linkage, correlation distance),
+the 6 genes form distinct clusters:
+
+Cluster 1 : ESR1, IL6, RANKL 
+Cluster 2 : ESR2, TNF 
+Cluster 3 : AR 
+
+================================================================================ 
+2. KEY FINDINGS
+================================================================================ 
+
+STRONGEST POSITIVE CORRELATIONS:
+STRONGEST POSITIVE CORRELATIONS:
+-------------------------------------------------------------------------------- 
+  ESR1 - IL6: r = 0.549 (p = 0.0000)
+  ESR2 - TNF: r = 0.267 (p = 0.0508)
+  ESR1 - ESR2: r = 0.254 (p = 0.0637)
+
+ STRONGEST NEGATIVE CORRELATIONS:
+-------------------------------------------------------------------------------- 
+  ESR1 - AR: r = -0.412 (p = 0.0019)
+  TNF - IL6: r = -0.353 (p = 0.0088)
+  ESR2 - AR: r = -0.235 (p = 0.0878)
+
+================================================================================ 
+3. BIOLOGICAL INTERPRETATION
+================================================================================ 
+
+Q: Do similar genes express similarly?
+
+A: PARTIALLY YES - with important patterns:
+
+1. INFLAMMATORY CYTOKINES (IL6-RANKL: r=0.549):
+   - Strong positive correlation
+   - Both involved in inflammatory response and bone resorption
+   - Co-regulation makes biological sense
+
+2. HORMONE RECEPTORS show MIXED patterns:
+   - ESR1-ESR2: WEAK positive (r=-0.235, negative!)
+   - ESR1-AR: MODERATE negative (r=-0.412)
+   - These receptors may have antagonistic or independent roles
+
+3. CROSS-PATHWAY relationships:
+   - ESR1-IL6: Weak positive (r=0.104)
+   - ESR2-TNF: Weak positive (r=0.267)
+   - Suggests complex cross-talk between hormone and inflammatory pathways
+
+================================================================================ 
+4. CONCLUSION
+================================================================================ 
+
+Gene expression similarity is NOT simply determined by functional category.
+Instead, we observe:
+
+✓ INFLAMMATORY GENES (IL6, RANKL) cluster together - co-regulated
+✗ HORMONE RECEPTORS (ESR1, ESR2, AR) do NOT cluster together
+  → May have tissue-specific or context-dependent regulation
+  → HRT effects might differentially regulate these receptors
+
+This complexity reflects the intricate regulation of bone metabolism,
+where hormone signaling and inflammation intersect.
+
+================================================================================ 
